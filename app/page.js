@@ -1,59 +1,57 @@
+import Orçamento from "@/componentes/orcamento";
+import Aulas from "@/componentes/aulas";
+
 export default function Home() {
   return (
     <main className="min-h-screen bg-zinc-50 dark:bg-zinc-950">
       {/* Hero */}
       <section className="relative overflow-hidden bg-gradient-to-b from-blue-50 via-white to-white dark:from-zinc-950 dark:via-zinc-900 dark:to-zinc-950">
-  {/* Efeito de fundo */}
-  <div className="absolute -top-32 left-1/2 h-96 w-96 -translate-x-1/2 rounded-full bg-blue-500/10 blur-3xl" />
+        {/* Efeito de fundo */}
+        <div className="absolute -top-32 left-1/2 h-96 w-96 -translate-x-1/2 rounded-full bg-blue-500/10 blur-3xl" />
 
-  <div className="relative mx-auto grid max-w-7xl items-center gap-16 px-6 py-16 lg:py-24 lg:grid-cols-2">
+        <div className="relative mx-auto grid max-w-7xl items-center gap-16 px-6 py-16 lg:py-24 lg:grid-cols-2">
 
-    {/* Conteúdo */}
-    <div>
-      <span className="inline-flex rounded-full bg-blue-100 px-4 py-2 text-sm font-semibold text-blue-700 dark:bg-blue-900/30 dark:text-blue-300">
-        Professor de Música • Isaac Vinicius
-      </span>
+          {/* Conteúdo */}
+          <div>
+            <span className="inline-flex rounded-full bg-blue-100 px-4 py-2 text-sm font-semibold text-blue-700 dark:bg-blue-900/30 dark:text-blue-300">
+              Professor de Música • Isaac Vinicius
+            </span>
 
-      <h1 className="mt-6 text-4xl sm:text-5xl lg:text-6xl font-extrabold leading-tight text-zinc-900 dark:text-white">
-        Transforme sua paixão pela música em{" "}
-        <span className="text-blue-800">
-          conhecimento e performance.
-        </span>
-      </h1>
+            <h1 className="mt-6 text-4xl sm:text-5xl lg:text-6xl font-extrabold leading-tight text-zinc-900 dark:text-white">
+              Transforme sua paixão pela música em{" "}
+              <span className="text-blue-800">
+                conhecimento e performance.
+              </span>
+            </h1>
 
-      <p className="mt-8 max-w-xl text-base sm:text-lg leading-7 sm:leading-8 text-zinc-600 dark:text-zinc-300">
-        Aulas de teclado, violão, guitarra, bateria, contrabaixo e teoria
-        musical para crianças, jovens e adultos. Uma metodologia moderna,
-        personalizada e focada na evolução de cada aluno.
-      </p>
+            <p className="mt-8 max-w-xl text-base sm:text-lg leading-7 sm:leading-8 text-zinc-600 dark:text-zinc-300">
+              Aulas de teclado, violão, guitarra, bateria, contrabaixo e teoria
+              musical para crianças, jovens e adultos. Uma metodologia moderna,
+              personalizada e focada na evolução de cada aluno.
+            </p>
 
-      <div className="mt-10 flex flex-col sm:flex-row flex-wrap gap-4">
-        <button className="w-full sm:w-auto rounded-xl bg-blue-800 px-8 py-4 font-semibold text-white shadow-lg transition hover:bg-blue-700">
-          Solicitar Orçamento
-        </button>
+            <div className="mt-10 flex flex-col sm:flex-row flex-wrap gap-4">
+              <Orçamento></Orçamento>
+              <Aulas></Aulas>
+            </div>
 
-        <button className="w-full sm:w-auto rounded-xl border border-zinc-300 bg-white px-8 py-4 font-semibold text-zinc-800 transition hover:border-blue-600 hover:text-blue-600 dark:border-zinc-700 dark:bg-zinc-900 dark:text-white">
-          Conheça as Aulas
-        </button>
-      </div>
+          </div>
 
-    </div>
+          {/* Imagem */}
+          <div className="flex justify-center py-6 lg:py-0">
+            <div className="relative">
+              <div className="absolute inset-0 rounded-3xl bg-blue-800/20 blur-2xl"></div>
 
-    {/* Imagem */}
-    <div className="flex justify-center py-6 lg:py-0">
-      <div className="relative">
-        <div className="absolute inset-0 rounded-3xl bg-blue-800/20 blur-2xl"></div>
+              <img
+                src="/isaac3.png"
+                alt="Professor Isaac Vinicius"
+                className="relative w-full max-w-[420px] h-auto rounded-3xl object-cover shadow-2xl lg:h-[550px] lg:w-[420px]"
+              />
+            </div>
+          </div>
 
-        <img
-          src="/isaac.png"
-          alt="Professor Isaac Vinicius"
-          className="relative w-full max-w-[420px] h-auto rounded-3xl object-cover shadow-2xl lg:h-[550px] lg:w-[420px]"
-        />
-      </div>
-    </div>
-
-  </div>
-</section>
+        </div>
+      </section>
 
       {/* Sobre */}
       <section className="mx-auto max-w-7xl px-6 py-20">
@@ -383,9 +381,7 @@ export default function Home() {
             </p>
           </div>
 
-          <button className="rounded-xl bg-blue-800 px-8 py-4 font-semibold text-white transition hover:bg-blue-900">
-            Solicitar Orçamento
-          </button>
+          <Orçamento></Orçamento>
 
         </div>
       </section>
@@ -414,7 +410,7 @@ export default function Home() {
               </h4>
 
               <ul className="mt-4 space-y-3">
-                <li>📞 (35) 998626289</li>
+                <li>📞 (35) 9 9862-6289</li>
                 <li>✉️ contato@studiomusic.com</li>
                 <li>📍 Lavras - MG</li>
               </ul>
@@ -428,15 +424,14 @@ export default function Home() {
 
               <ul className="mt-4 space-y-3">
                 <li>Segunda a Sexta</li>
-                <li>08:00 às 20:00</li>
-                <li>Sábado: 08:00 às 12:00</li>
+                <li>08:00 às 18:00</li>
               </ul>
             </div>
 
           </div>
 
           <div className="mt-12 border-t border-zinc-800 pt-6 text-center text-sm text-black">
-            © {new Date().getFullYear()} Ana Luiza - Todos os direitos reservados.
+            © {new Date().getFullYear()} Ana Luiza Souza - Todos os direitos reservados.
           </div>
 
         </div>
