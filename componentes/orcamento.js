@@ -108,22 +108,22 @@ export default function Orcamento() {
                   <input
                     type="text"
                     placeholder="Nome completo"
-                    className="w-full rounded-xl border border-gray-300 px-4 py-3 outline-none transition focus:ring-2 focus:ring-blue-800"
+                    className="w-full rounded-xl border border-gray-600 px-4 py-3 text-black placeholder:text-black outline-none transition focus:ring-2 focus:ring-blue-800"
                   />
 
                   <input
                     type="email"
                     placeholder="E-mail"
-                    className="w-full rounded-xl border border-gray-300 px-4 py-3 outline-none transition focus:ring-2 focus:ring-blue-800"
+                    className="w-full rounded-xl border border-gray-600 px-4 py-3 text-black placeholder:text-black outline-none transition focus:ring-2 focus:ring-blue-800"
                   />
 
                   <input
                     type="tel"
                     placeholder="WhatsApp"
-                    className="w-full rounded-xl border border-gray-300 px-4 py-3 outline-none transition focus:ring-2 focus:ring-blue-800"
+                    className="w-full rounded-xl border border-gray-600 px-4 py-3 text-black placeholder:text-black outline-none transition focus:ring-2 focus:ring-blue-800"
                   />
 
-                  <select className="w-full rounded-xl border border-gray-300 px-4 py-3 outline-none transition focus:ring-2 focus:ring-blue-800">
+                  <select className="w-full rounded-xl border text-black border-gray-600 px-4 py-3 outline-none transition focus:ring-2 focus:ring-blue-800">
                     <option>Instrumento desejado</option>
                     <option>Violão</option>
                     <option>Guitarra</option>
@@ -134,7 +134,7 @@ export default function Orcamento() {
                     <option>Canto</option>
                   </select>
 
-                  <select className="w-full rounded-xl border border-gray-300 px-4 py-3 outline-none transition focus:ring-2 focus:ring-blue-800">
+                  <select className="w-full rounded-xl border text-black border-gray-600 px-4 py-3 outline-none transition focus:ring-2 focus:ring-blue-800">
                     <option>Nível de conhecimento</option>
                     <option>Iniciante</option>
                     <option>Intermediário</option>
@@ -144,7 +144,7 @@ export default function Orcamento() {
                   <textarea
                     rows={5}
                     placeholder="Conte um pouco sobre seus objetivos..."
-                    className="w-full resize-none rounded-xl border border-gray-300 px-4 py-3 outline-none transition focus:ring-2 focus:ring-blue-800"
+                    className="w-full resize-none rounded-xl border border-gray-600 px-4 py-3 text-black placeholder:text-black outline-none transition focus:ring-2 focus:ring-blue-800"
                   />
 
                   <button
